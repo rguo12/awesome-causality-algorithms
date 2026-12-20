@@ -37,6 +37,7 @@ Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 |[causal-learn](https://causal-learn.readthedocs.io/en/latest/)|[Python](https://github.com/py-why/causal-learn)|Causal Discovery, Causal Representation Learning, Statistical Tests.|
 |Trustworthy AI|[Python](https://github.com/huawei-noah/trustworthyAI)|Causal Structure Learning, Causal Disentangled Representation Learning, gCastle (or pyCastle, pCastle).|
 |[YLearn](https://ylearn.readthedocs.io/en/latest/)|[Python](https://github.com/DataCanvasIO/YLearn)|Python package for causal discovery, causal effect identification/estimation, counterfactual inference, policy learning, etc.|
+|[CausalOS](https://nazeeh111.github.io/CausalOS/demo/)|[Python](https://github.com/nazeeh111/CausalOS)|Local causal-analysis and experimental-design laboratory for comparing causal explanations, checking identifying assumptions, estimating effects, and selecting simulated interventions.|
 
 ### Treatment Effect Estimation / Uplift Modeling
 |Name|Paper/Documentation|Venue|Code|Comment|
